@@ -1,5 +1,5 @@
 # EDA USING BIVARIATE AND MULTIVARIATE ANALYSIS
 
-<div style="color:red;font-size:28px">Author</div>
+<h2>Author</h2>
 
 <a href="https://github.com/tropicalbee">`tropicalbee`</a>
